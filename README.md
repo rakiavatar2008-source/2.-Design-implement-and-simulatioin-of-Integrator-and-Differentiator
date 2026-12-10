@@ -63,13 +63,19 @@ We get, CF = (1.59*103*10-7) / 15.9*103
  
 **INTEGRATOR:**
   **CIRCUIT DIAGRAM**
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/0263a63b-2faa-40c8-92b6-f69409528b78" />
 
 
   **MODEL GRAPH:**
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/93b89afc-8ef6-432b-a1ea-130bc58b3c39" />
+
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/be69d558-1119-4bff-8775-5e05c383c72d" />
+
 
 
   **TABULATION:**
  
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/d6d2689e-4125-4d7a-9aac-ef0dd60d2b44" />
 
 **MODEL CALCULATION:**
 
