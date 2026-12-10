@@ -77,16 +77,24 @@ We get, CF = (1.59*103*10-7) / 15.9*103
  
 <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/d6d2689e-4125-4d7a-9aac-ef0dd60d2b44" />
 
-**MODEL CALCULATION:**
+**GRAPH:**
+
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/b59e0137-bb45-4064-bc03-4d03301c6fdb" />
 
 **DIFFERENTIATOR:**
   **CIRCUIT DIAGRAM**
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/5bae9057-7cf6-4389-9869-33dbc456e5e9" />
 
 
   **MODEL GRAPH:**
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/41ebe844-9c23-43cd-b3ea-5b8c3eb224f3" />
 
 
   **TABULATION:**
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/b1580a7b-745a-4243-b3f3-5543a1df439f" />
+
+**GRAPH:**
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/0bb6e7f0-5e0e-4ad3-a6ad-283168f15122" />
 
  
 
